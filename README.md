@@ -98,7 +98,3 @@ Tell us what you are trying to improve, what exists today, and what success woul
 *Designing, building, and improving useful digital products for teams everywhere.*
 
 </div>
-
-## Marketing direction behind this update
-
-This README is structured around current B2B conversion patterns: a specific outcome-led headline, audience and problem clarity, concrete capabilities, proof through examples, a transparent process, risk-reducing delivery language, and repeated low-friction calls to action. It also reflects current 2026 software buying themes—AI used pragmatically, workflow automation, security, maintainability, measurable growth, and faster incremental delivery—without making unsupported performance claims.
