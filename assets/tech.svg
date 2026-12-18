@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 286" width="900" height="286" role="img" aria-labelledby="title desc">
+  <title id="title">Our technical stack</title>
+  <desc id="desc">Interface: React, Svelte, Next.js, TypeScript, Tailwind, React Native, Flutter. Services: Node.js, Python, Django, Rust. Data and cloud: Cloudflare Workers, D1, R2, Workers AI, PostgreSQL, SQLite, Redis. Delivery: Docker, GitHub Actions, CI/CD.</desc>
+  <rect width="900" height="286" rx="18" fill="#FAF8F6"/>
+  <rect x="0.75" y="0.75" width="898.5" height="284.5" rx="18" fill="none" stroke="#E5E1DD" stroke-width="1.5"/>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="34" y="38" font-size="11" font-weight="700" fill="#FF611A" letter-spacing="2">TECHNICAL SNAPSHOT</text>
+    <text x="34" y="66" font-size="21" font-weight="800" fill="#242424">Modern tools, chosen for the job.</text>
+
+    <g font-size="10.5" font-weight="700" fill="#8A837D" letter-spacing="1.2">
+      <text x="34" y="111">INTERFACE</text>
+      <text x="34" y="155">SERVICES</text>
+      <text x="34" y="199">DATA &amp; CLOUD</text>
+      <text x="34" y="243">DELIVERY</text>
+    </g>
+
+    <g font-size="12" font-weight="600" text-anchor="middle" fill="#242424">
+      <!-- Row 1 -->
+      <rect x="160" y="90" width="74" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="197" y="109">React</text>
+      <rect x="244" y="90" width="76" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="282" y="109">Svelte</text>
+      <rect x="330" y="90" width="86" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="373" y="109">Next.js</text>
+      <rect x="426" y="90" width="96" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="474" y="109">TypeScript</text>
+      <rect x="532" y="90" width="84" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="574" y="109">Tailwind</text>
+      <rect x="626" y="90" width="108" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="680" y="109">React Native</text>
+      <rect x="744" y="90" width="70" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="779" y="109">Flutter</text>
+
+      <!-- Row 2 -->
+      <rect x="160" y="134" width="82" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="201" y="153">Node.js</text>
+      <rect x="252" y="134" width="82" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="293" y="153">Python</text>
+      <rect x="344" y="134" width="84" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="386" y="153">Django</text>
+      <rect x="438" y="134" width="68" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="472" y="153">Rust</text>
+
+      <!-- Row 3 -->
+      <rect x="160" y="178" width="142" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="231" y="197">Cloudflare Workers</text>
+      <rect x="312" y="178" width="52" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="338" y="197">D1</text>
+      <rect x="374" y="178" width="52" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="400" y="197">R2</text>
+      <rect x="436" y="178" width="96" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="484" y="197">Workers AI</text>
+      <rect x="542" y="178" width="104" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="594" y="197">PostgreSQL</text>
+      <rect x="656" y="178" width="78" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="695" y="197">SQLite</text>
+      <rect x="744" y="178" width="70" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="779" y="197">Redis</text>
+
+      <!-- Row 4 -->
+      <rect x="160" y="222" width="78" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="199" y="241">Docker</text>
+      <rect x="248" y="222" width="124" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="310" y="241">GitHub Actions</text>
+      <rect x="382" y="222" width="70" height="28" rx="14" fill="#FFFFFF" stroke="#DED8D2"/>
+      <text x="417" y="241">CI/CD</text>
+    </g>
+
+    <text x="34" y="272" font-size="11" font-weight="400" fill="#8A837D">We pick tools around your product, team, security needs, and scale — not the other way around.</text>
+  </g>
+</svg>

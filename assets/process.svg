@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 230" width="900" height="230" role="img" aria-labelledby="title desc">
+  <title id="title">How we work</title>
+  <desc id="desc">Five steps: Discover, Shape, Build, Launch, Improve.</desc>
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFB58C"/>
+      <stop offset="1" stop-color="#FF611A"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="230" rx="18" fill="#242424"/>
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="34" y="42" font-size="11" font-weight="700" fill="#FF8A4C" letter-spacing="2">HOW WE WORK</text>
+    <text x="34" y="72" font-size="22" font-weight="800" fill="#FFFFFF">Small steps, visible progress, no surprises.</text>
+  </g>
+
+  <path d="M92 122H808" stroke="url(#line)" stroke-width="2" stroke-opacity="0.55"/>
+  <polygon points="807,117 817,122 807,127" fill="#FF611A"/>
+
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <!-- 1 -->
+    <circle cx="92" cy="122" r="21" fill="#FF611A"/>
+    <text x="92" y="127" font-size="13" font-weight="800" fill="#FFFFFF">01</text>
+    <text x="92" y="171" font-size="15" font-weight="700" fill="#FFFFFF">Discover</text>
+    <text x="92" y="191" font-size="11" font-weight="400" fill="#FFFFFF" fill-opacity="0.62">Goals, users, risks,</text>
+    <text x="92" y="207" font-size="11" font-weight="400" fill="#FFFFFF" fill-opacity="0.62">smallest first release</text>
+
+    <!-- 2 -->
+    <circle cx="271" cy="122" r="21" fill="#2E2E2E" stroke="#FF8A4C" stroke-width="1.5"/>
+    <text x="271" y="127" font-size="13" font-weight="800" fill="#FF8A4C">02</text>
+    <text x="271" y="171" font-size="15" font-weight="700" fill="#FFFFFF">Shape</text>
+    <text x="271" y="191" font-size="11" font-weight="400" fill="#FFFFFF" fill-opacity="0.62">Experience, priority,</text>
+    <text x="271" y="207" font-size="11" font-weight="400" fill="#FFFFFF" fill-opacity="0.62">testable decisions</text>
+
+    <!-- 3 -->
+    <circle cx="450" cy="122" r="21" fill="#2E2E2E" stroke="#FF8A4C" stroke-width="1.5"/>
+    <text x="450" y="127" font-size="13" font-weight="800" fill="#FF8A4C">03</text>
+    <text x="450" y="171" font-size="15" font-weight="700" fill="#FFFFFF">Build</text>
+    <text x="450" y="191" font-size="11" font-weight="400" fill="#FFFFFF" fill-opacity="0.62">Visible increments,</text>
+    <text x="450" y="207" font-size="11" font-weight="400" fill="#FFFFFF" fill-opacity="0.62">frequent feedback</text>
+
+    <!-- 4 -->
+    <circle cx="629" cy="122" r="21" fill="#2E2E2E" stroke="#FF8A4C" stroke-width="1.5"/>
+    <text x="629" y="127" font-size="13" font-weight="800" fill="#FF8A4C">04</text>
+    <text x="629" y="171" font-size="15" font-weight="700" fill="#FFFFFF">Launch</text>
+    <text x="629" y="191" font-size="11" font-weight="400" fill="#FFFFFF" fill-opacity="0.62">Hosting, monitoring,</text>
+    <text x="629" y="207" font-size="11" font-weight="400" fill="#FFFFFF" fill-opacity="0.62">docs, smooth handoff</text>
+
+    <!-- 5 -->
+    <circle cx="808" cy="122" r="21" fill="#2E2E2E" stroke="#FF8A4C" stroke-width="1.5"/>
+    <text x="808" y="127" font-size="13" font-weight="800" fill="#FF8A4C">05</text>
+    <text x="808" y="171" font-size="15" font-weight="700" fill="#FFFFFF">Improve</text>
+    <text x="808" y="191" font-size="11" font-weight="400" fill="#FFFFFF" fill-opacity="0.62">Real usage signals,</text>
+    <text x="808" y="207" font-size="11" font-weight="400" fill="#FFFFFF" fill-opacity="0.62">next valuable wins</text>
+  </g>
+</svg>
